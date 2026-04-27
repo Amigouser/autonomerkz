@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /c/Users/user/Desktop/autonomerkz status)",
+      "Bash(git -C /c/Users/user/Desktop/autonomerkz remote -v)",
+      "Bash(git -C /c/Users/user/Desktop/autonomerkz rev-parse --show-toplevel)",
+      "Bash(gh auth *)",
+      "Bash(git config *)",
+      "Bash(git -C /c/Users/user/Desktop/autonomerkz init)",
+      "Bash(git -C /c/Users/user/Desktop/autonomerkz add index.html .gitignore photo_2026-04-27_21-02-00.jpg photo_1_2026-04-27_21-01-25.jpg photo_2_2026-04-27_21-01-25.jpg photo_3_2026-04-27_21-01-25.jpg photo_4_2026-04-27_21-01-25.jpg photo_5_2026-04-27_21-01-25.jpg photo_6_2026-04-27_21-01-25.jpg photo_7_2026-04-27_21-01-25.jpg photo_8_2026-04-27_21-01-25.jpg)",
+      "Bash(git -C /c/Users/user/Desktop/autonomerkz -c user.name=Sasha -c user.email=sasanikitin28@gmail.com commit -m ' *)",
+      "Bash(git -C /c/Users/user/Desktop/autonomerkz remote add origin https://github.com/Amigouser/autonomerkz.git)",
+      "Bash(git -C /c/Users/user/Desktop/autonomerkz push -u origin master)",
+      "Bash(git -C /c/Users/user/Desktop/autonomerkz add index.html)",
+      "Bash(git -C /c/Users/user/Desktop/autonomerkz -c user.name=\"Sasha\" -c user.email=\"sasanikitin28@gmail.com\" commit -m \"Fix mobile layout, restore hero title, uniform gallery, remove old TG handle from footer\")",
+      "Bash(git -C /c/Users/user/Desktop/autonomerkz push)"
+    ]
+  }
+}
